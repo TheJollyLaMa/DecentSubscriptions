@@ -1,0 +1,12 @@
+{
+  "format": "decent-default-deployment-v1",
+  "contractName": "DecentSubscriptionsV1",
+  "chainId": 8453,
+  "address": "0x71b6D4E7d6f71A50d7C1638058a13C5655dCAeAe",
+  "owner": null,
+  "deployer": "0xcAeEd8422fB5682C298B7F0971906d446fFd4e7a",
+  "transactionHash": "0x2a778e067e06eec27dcb43158ad79f816699fd27ab9e492ad104de47ae33f7d5",
+  "blockNumber": 63474645,
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "runtimeCodeHash": "0x61f2dd9011da5fc6de01659255789130dc52b6e51fbf962744ab3db862f2e284"
+}

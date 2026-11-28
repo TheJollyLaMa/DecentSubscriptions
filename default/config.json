@@ -3,7 +3,7 @@
   "title": "DecentSubscriptions V1",
   "contractName": "DecentSubscriptionsV1",
   "port": 4313,
-  "mode": "unconfigured",
-  "chainId": null,
-  "address": ""
+  "mode": "wallet",
+  "chainId": 8453,
+  "address": "0x71b6D4E7d6f71A50d7C1638058a13C5655dCAeAe"
 }
