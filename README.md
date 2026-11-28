@@ -1,4 +1,4 @@
-# ⚸ 🔆[DecentSubscriptions](https://TheJollyLaMa.github.io/DecentSubscriptions/public)
+# ⚸ 🔆[DecentSubscriptions](https://TheJollyLaMa.github.io/DecentSubscriptions/default/)
 
 A Decent Super Simple Smart Subscriber button
 
@@ -8,7 +8,10 @@ New projects can use `contracts/default/DecentSubscriptionsV1.sol` and
 [`default/index.html`](default/index.html). The original
 `SubscriptionWithPrepay`, ABI, deployed address and `public/` app are unchanged.
 **This is prepaid access, not recurring billing, a direct-debit mandate or a
-refundable balance.** No consumer, ArtFi or router migration is included.
+refundable balance.**
+
+**Live on Base:** [`0x71b6D4E7d6f71A50d7C1638058a13C5655dCAeAe`](https://basescan.org/address/0x71b6D4E7d6f71A50d7C1638058a13C5655dCAeAe) ([deployment record](default/deployment.json)). Payments go
+straight to each plan's payee; the contract holds no funds.
 
 ### Explicit plan and access lifecycle
 
@@ -66,8 +69,9 @@ deployment can serve built `default/` with `default/config.json` set to
 `mode: "wallet"` and independently verified `chainId`/V1 `address`. Empty
 configuration disables writes. The preview always substitutes its synthetic
 chain. Wallet mode checks chain and code presence, resets on account/chain
-changes, but does not establish ABI/bytecode correctness. No deployment script
-or existing-address substitution is provided.
+changes, but does not establish ABI/bytecode correctness. `scripts/deploy-base.mjs`
+simulates a Base deployment against live state by default; `--broadcast` deploys,
+verifies the runtime code and writes `default/deployment.json` and `default/config.json`.
 
 ### Reuse decision and receiving tests
 
@@ -129,7 +133,7 @@ authorization tests. Specialized recurring/refund models need their own version.
 
 ## 🛠️ **Tech Stack**
 - **Frontend**: HTML, CSS, JavaScript
-- **Blockchain**: Base (Base deployment pending; the original Polygon contract is retired)
+- **Blockchain**: Base ([`0x71b6D4E7d6f71A50d7C1638058a13C5655dCAeAe`](https://basescan.org/address/0x71b6D4E7d6f71A50d7C1638058a13C5655dCAeAe); the original Polygon contract is retired)
 - **Smart Contracts**: Solidit
 - **Wallet Integration**: ethers.js
 
