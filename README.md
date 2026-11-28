@@ -129,17 +129,20 @@ authorization tests. Specialized recurring/refund models need their own version.
 
 ## 🛠️ **Tech Stack**
 - **Frontend**: HTML, CSS, JavaScript
-- **Blockchain**: Polygon
+- **Blockchain**: Base (Base deployment pending; the original Polygon contract is retired)
 - **Smart Contracts**: Solidit
 - **Wallet Integration**: ethers.js
 
-## ⚸📜 [The Contract](https://polygonscan.com/address/0x8C6E80B510216840f4eFf18D6d2A9bD81f38e6CC#events)
+## ⚸📜 [Retired Polygon contract (legacy record)](https://polygonscan.com/address/0x8C6E80B510216840f4eFf18D6d2A9bD81f38e6CC#events)
+
+Everything in the Decent ecosystem now runs on Base. The Polygon contract above
+is retired history and is not used for new subscriptions.
 
 * another Decent Realization by TheJollyLaMa 
 
 ## Local DecentHeader integration
 
-Entries: `public/index.html` (legacy Polygon) and `default/index.html` (V1).
+Entries: `public/index.html` (retired legacy Polygon) and `default/index.html` (V1).
 One themed native header provides click-only wallet identity, explicit
 Pinata/Kubo connectivity verification and About; no DBusk widget.
 Default wallet operations share the header BrowserProvider, verify configured
